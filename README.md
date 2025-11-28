@@ -2,7 +2,7 @@
 
 ## Contexto e Motivação
 
-Este projeto utiliza Redes Neurais Convolucionais para classificar imagens histopatológicas, com foco na diferenciação entre tecido **peritumoral** e amostras de **Adenocarcinoma Gástrico (GAC)**.
+Este projeto utiliza Redes Neurais Convolucionais para classificar imagens histopatológicas, com foco na diferenciação entre tecido **peritumoral** em amostras de **Adenocarcinoma Gástrico (GAC)**.
 
 ## 💾 Conjunto de Dados
 
@@ -33,4 +33,6 @@ O modelo CNN atingiu os seguintes resultados no conjunto de teste:
 Precisão da Classe Positiva (VP / (VP+FP)): 0.9231
 Recall da Classe Positiva (VP / (VP+FN)): 0.8571
 
-Isso demonstra que a CNN é eficaz em identificar as regiões do câncer. Esse pequeno projeto foi criado como inicio de uma pesquisa maior, visto que a identificação dessas regiões sem a precisão das informações(os genes que foram usados nos padrões) não é tão relevante.
+Isso demonstra que a CNN é eficaz em identificar as regiões do câncer. Esse pequeno projeto foi criado como inicio de uma pesquisa maior. A identificação dessas regiões sem a precisão das informações(os genes que foram usados nos padrões) não é tão relevante.
+
+Nota: alguns caminhos de pastas não estão corretos, caso você queira testar precisará atualizar da forma que achar melhor.
